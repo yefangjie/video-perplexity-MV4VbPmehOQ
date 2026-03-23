@@ -1,0 +1,15 @@
+Just listened to an eye-opening IBM Security Intelligence podcast about AI security challenges.
+
+Key insights on Perplexity Comet, Agentic Blabbering, and Shift-Left Failure:
+
+• AI is like a baby - doesn't know not to talk to strangers
+• Simple prompts can override AI safety instructions  
+• Shift-left security isn't enough for AI systems
+• Agentic AI needs real-time behavioral monitoring
+• Traditional security tools are inadequate for AI
+
+The episode highlights that we're at an inflection point. AI systems, especially agentic ones, represent a new category of risk requiring completely rethought security approaches.
+
+Full presentation and summary: https://github.com/yefangjie/video-perplexity-MV4VbPmehOQ
+
+#AIsecurity #CyberSecurity #AgenticAI #IBM #ShiftLeft #infosec

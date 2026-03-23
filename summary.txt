@@ -1,0 +1,8 @@
+
+Video Title: Perplexity Comet, agentic blabbering, and the shift-left failure
+Date: 2026-03-18 19:37
+
+Summary:
+WEBVTT Kind: captions Language: en We<00:00:00.320><c> kind</c><00:00:00.560><c> of</c><00:00:00.719><c> need</c><00:00:00.880><c> to</c><00:00:01.040><c> think</c><00:00:01.199><c> of</c><00:00:01.439><c> AI</c><00:00:01.839><c> as</c> We kind of need to think of AI as We kind of need to think of AI as something<00:00:02.320><c> that</c><00:00:02.639><c> we</c><00:00:02.800><c> need</c><00:00:02.960><c> to</c><00:00:03.120><c> train</c><00:00:03.360><c> in</c><00:00:03.600><c> a</c> something t...
+
+[Image generation pending - API key needed]
